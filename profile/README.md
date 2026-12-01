@@ -18,9 +18,9 @@
 
 ---
 
-**CraftMann** is an independent software studio that builds focused desktop apps, for macOS, Windows and Linux. Each app does one job and does it properly. Each one is free and open source, keeps your files on your machine, and can be driven by you or by your AI agents through MCP and a CLI.
+**CraftMann** is an independent software studio that builds focused desktop apps. Each app does one job and does it properly. Each one is free and open source, keeps your files on your machine, and can be driven by you or by your AI agents through MCP and a CLI.
 
-We're starting with **CaptureMann**, and more tools are on the workbench.
+**CaptureMann** is out now, **WiseMann** is coming soon, and more tools are on the workbench.
 
 ## 🧰 The apps
 
@@ -34,7 +34,7 @@ We're starting with **CaptureMann**, and more tools are on the workbench.
       <p><b>Capture anything. Ship it anywhere.</b><br>
       Screenshots, screen recordings and audio recordings at your display's native resolution, with a webcam bubble, an editor, and local AI for transcripts, captions, speaker labels and meeting minutes that stay on your computer. Save to a local folder or Google Drive, publish to YouTube, or let your AI agents do it all over 90 MCP tools and a matching CLI.</p>
       <p>
-        <img alt="Status" src="https://img.shields.io/badge/status-v0.3.7-3DD68C?style=flat-square&labelColor=161619">
+        <img alt="Status" src="https://img.shields.io/badge/status-v0.3.8-3DD68C?style=flat-square&labelColor=161619">
         <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-EDEDEF?style=flat-square&labelColor=161619">
         <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-F0B43C?style=flat-square&labelColor=161619">
         <img alt="MCP" src="https://img.shields.io/badge/MCP-ready-5B8CFF?style=flat-square&labelColor=161619">
@@ -48,6 +48,28 @@ We're starting with **CaptureMann**, and more tools are on the workbench.
         <a href="https://github.com/craft-mann/capturemann/issues">Issues</a>
       </p>
       <p><sub>One app for <b>macOS 13+</b> (Apple Silicon and Intel; signed and notarized), <b>Windows 11</b> (x64; the files are not signed yet, so SmartScreen warns) and <b>Linux</b> (Ubuntu 24.04+, x86_64 and aarch64).</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://www.craftmann.app/wisemann/"><img src="./assets/wisemann.svg" width="72" height="72" alt="WiseMann icon"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://www.craftmann.app/wisemann/">WiseMann</a></h3>
+      <p><b>Ask your documents. Every answer shows its source.</b><br>
+      Reads the folders on your Mac, such as contracts, policies and minutes, and answers in plain words with the page each answer came from, or says "not found". Ask from anywhere with ⌥ Space, compare clauses side by side, export with citations, and work in English or Tiếng Việt using a local AI model. PDF, Word, text and Markdown files stay on your computer, and AI agents can use it through MCP and a CLI.</p>
+      <p>
+        <img alt="Status" src="https://img.shields.io/badge/status-coming%20soon-F0B43C?style=flat-square&labelColor=161619">
+        <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS-EDEDEF?style=flat-square&labelColor=161619">
+        <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-F0B43C?style=flat-square&labelColor=161619">
+        <img alt="MCP" src="https://img.shields.io/badge/MCP-ready-5B8CFF?style=flat-square&labelColor=161619">
+        <img alt="CLI" src="https://img.shields.io/badge/CLI-ready-5B8CFF?style=flat-square&labelColor=161619">
+      </p>
+      <p>
+        <a href="https://www.craftmann.app/wisemann/">Project Site</a> ·
+        <a href="https://www.craftmann.app/#notify"><b>Notify me</b></a>
+      </p>
+      <p><sub>For <b>Mac with Apple silicon</b>, <b>macOS 14+</b>. Works offline after a one-time model download. Not released yet.</sub></p>
     </td>
   </tr>
   <tr>
@@ -116,5 +138,5 @@ The CraftMann mark is the **Tool Rack M**: three bars like tools hanging on a wo
 ---
 
 <p align="center">
-  <sub>Made with care by CraftMann · Apps are open source under their own licenses (CaptureMann: Apache-2.0)</sub>
+  <sub>Made with care by CraftMann · Apps are open source under their own licenses (CaptureMann and WiseMann: Apache-2.0)</sub>
 </p>
