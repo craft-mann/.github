@@ -20,7 +20,7 @@
 
 **CraftMann** is an independent software studio that builds focused desktop apps. Each app does one job and does it properly. Each one is free and open source, keeps your files on your machine, and can be driven by you or by your AI agents through MCP and a CLI.
 
-**CaptureMann** is out now, **WiseMann** is coming soon, and more tools are on the workbench.
+**CaptureMann** and **WiseMann** are out now, and more tools are on the workbench.
 
 ## 🧰 The apps
 
@@ -57,19 +57,22 @@
     <td valign="top">
       <h3><a href="https://www.craftmann.app/wisemann/">WiseMann</a></h3>
       <p><b>Ask your documents. Every answer shows its source.</b><br>
-      Reads the folders on your Mac, such as contracts, policies and minutes, and answers in plain words with the page each answer came from, or says "not found". Ask from anywhere with ⌥ Space, compare clauses side by side, export with citations, and work in English or Tiếng Việt using a local AI model. PDF, Word, text and Markdown files stay on your computer, and AI agents can use it through MCP and a CLI.</p>
+      Reads the folders on your Mac, such as contracts, policies and minutes, and answers in plain words with the page each answer came from, or says "not found". Ask from anywhere with ⌥ Space, compare clauses side by side, export with citations, and work in English or Tiếng Việt using a local AI model. PDF, Word, Excel, PowerPoint, Markdown, text, HTML and email files stay on your computer, and AI agents can use it through MCP and a CLI.</p>
       <p>
-        <img alt="Status" src="https://img.shields.io/badge/status-coming%20soon-F0B43C?style=flat-square&labelColor=161619">
+        <img alt="Status" src="https://img.shields.io/badge/status-v0.1.0-3DD68C?style=flat-square&labelColor=161619">
         <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS-EDEDEF?style=flat-square&labelColor=161619">
         <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-F0B43C?style=flat-square&labelColor=161619">
         <img alt="MCP" src="https://img.shields.io/badge/MCP-ready-5B8CFF?style=flat-square&labelColor=161619">
         <img alt="CLI" src="https://img.shields.io/badge/CLI-ready-5B8CFF?style=flat-square&labelColor=161619">
       </p>
       <p>
+        <a href="https://github.com/craft-mann/wisemann/releases/tag/v0.1.0"><b>Download</b></a> ·
+        <a href="https://github.com/craft-mann/wisemann/releases/latest"><b>Releases</b></a> ·
+        <a href="https://github.com/craft-mann/wisemann">Source</a> ·
         <a href="https://www.craftmann.app/wisemann/">Project Site</a> ·
-        <a href="https://www.craftmann.app/#notify"><b>Notify me</b></a>
+        <a href="https://github.com/craft-mann/wisemann/issues">Issues</a>
       </p>
-      <p><sub>For <b>Mac with Apple silicon</b>, <b>macOS 14+</b>. Works offline after a one-time model download. Not released yet.</sub></p>
+      <p><sub>For <b>Mac with Apple silicon</b>, <b>macOS 14+</b>. Signed and notarized. Works offline after a one-time model download. Also via Homebrew: <code>brew install --cask craft-mann/tap/wisemann</code>.</sub></p>
     </td>
   </tr>
   <tr>
