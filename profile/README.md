@@ -59,14 +59,14 @@
       <p><b>Ask your documents. Every answer shows its source.</b><br>
       Reads the folders on your Mac, such as contracts, policies and minutes, and answers in plain words with the page each answer came from, or says "not found". Ask from anywhere with ⌥ Space, compare clauses side by side, export with citations, and work in English or Tiếng Việt using a local AI model. PDF, Word, Excel, PowerPoint, Markdown, text, HTML and email files stay on your computer, and AI agents can use it through MCP and a CLI.</p>
       <p>
-        <img alt="Status" src="https://img.shields.io/badge/status-v0.2.0-3DD68C?style=flat-square&labelColor=161619">
+        <img alt="Status" src="https://img.shields.io/badge/status-v0.2.1-3DD68C?style=flat-square&labelColor=161619">
         <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS-EDEDEF?style=flat-square&labelColor=161619">
         <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-F0B43C?style=flat-square&labelColor=161619">
         <img alt="MCP" src="https://img.shields.io/badge/MCP-ready-5B8CFF?style=flat-square&labelColor=161619">
         <img alt="CLI" src="https://img.shields.io/badge/CLI-ready-5B8CFF?style=flat-square&labelColor=161619">
       </p>
       <p>
-        <a href="https://github.com/craft-mann/wisemann/releases/tag/v0.2.0"><b>Download</b></a> ·
+        <a href="https://github.com/craft-mann/wisemann/releases/tag/v0.2.1"><b>Download</b></a> ·
         <a href="https://github.com/craft-mann/wisemann/releases/latest"><b>Releases</b></a> ·
         <a href="https://github.com/craft-mann/wisemann">Source</a> ·
         <a href="https://www.craftmann.app/wisemann/">Project Site</a> ·
